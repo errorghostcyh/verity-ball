@@ -1,0 +1,9 @@
+{
+  "item.verity_ball.ball_core": "Ball Spirit",
+  "entity.verity_ball.ball_spirit": "Ball Spirit",
+  "message.verity_ball.core_hello": "Hello! The Ball Spirit interaction system is online.",
+  "message.verity_ball.welcome": "Verity Ball is online! Ball Spirits follow you and teleport nearby when over 16 blocks away.",
+  "message.verity_ball.picked_up": "The Ball Spirit is back in your hand.",
+  "tooltip.verity_ball.place": "Right-click the ground: place Ball Spirit",
+  "tooltip.verity_ball.pick_up": "Empty-hand right-click the Ball Spirit: pick up"
+}

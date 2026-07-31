@@ -1,0 +1,9 @@
+{
+  "item.verity_ball.ball_core": "球灵",
+  "entity.verity_ball.ball_spirit": "球灵",
+  "message.verity_ball.core_hello": "你好！球灵的互动系统已经接通。",
+  "message.verity_ball.welcome": "Verity Ball 已启动！球灵会跟随你，距离超过 16 格会传送到你身边。",
+  "message.verity_ball.picked_up": "球灵已回到你的手中。",
+  "tooltip.verity_ball.place": "对着地面右键：放出球灵",
+  "tooltip.verity_ball.pick_up": "空手右键球灵：收回"
+}

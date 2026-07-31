@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="512" viewBox="0 0 1024 512">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ff3dc"/>
+      <stop offset="0.55" stop-color="#35c9ae"/>
+      <stop offset="1" stop-color="#147c78"/>
+    </linearGradient>
+    <radialGradient id="cheek">
+      <stop offset="0" stop-color="#ff9c9c" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff9c9c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="512" fill="url(#body)"/>
+  <path d="M0 255H1024" stroke="#106b70" stroke-width="10" opacity=".4"/>
+  <path d="M0 64H1024M0 448H1024" stroke="#d8fff6" stroke-width="18" opacity=".18"/>
+
+  <ellipse cx="420" cy="225" rx="38" ry="52" fill="#102f3c"/>
+  <ellipse cx="604" cy="225" rx="38" ry="52" fill="#102f3c"/>
+  <ellipse cx="408" cy="207" rx="11" ry="16" fill="#ffffff"/>
+  <ellipse cx="592" cy="207" rx="11" ry="16" fill="#ffffff"/>
+
+  <circle cx="338" cy="308" r="68" fill="url(#cheek)"/>
+  <circle cx="686" cy="308" r="68" fill="url(#cheek)"/>
+  <path d="M450 305Q512 365 574 305" fill="none" stroke="#102f3c" stroke-width="18" stroke-linecap="round"/>
+
+  <path d="M512 70L529 102L565 108L539 134L545 170L512 153L479 170L485 134L459 108L495 102Z"
+        fill="#ffd166" stroke="#fff1b8" stroke-width="5"/>
+
+  <g opacity=".25" fill="#e8fff9">
+    <circle cx="105" cy="158" r="18"/>
+    <circle cx="919" cy="158" r="18"/>
+    <circle cx="72" cy="352" r="11"/>
+    <circle cx="952" cy="352" r="11"/>
+  </g>
+</svg>

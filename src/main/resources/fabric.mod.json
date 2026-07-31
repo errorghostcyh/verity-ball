@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "verity_ball",
+	"version": "${version}",
+	"name": "Verity Ball",
+	"description": "Turn user-provided characters into interactive spherical companions.",
+	"authors": [
+		"errorghostcyh"
+	],
+	"contact": {
+		"homepage": "https://github.com/errorghostcyh/verity-ball",
+		"sources": "https://github.com/errorghostcyh/verity-ball",
+		"issues": "https://github.com/errorghostcyh/verity-ball/issues"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/verity_ball/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.verityball.VerityBallMod"
+		],
+		"client": [
+			"com.verityball.client.VerityBallClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
